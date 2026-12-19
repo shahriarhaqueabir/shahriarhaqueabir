@@ -6,7 +6,7 @@ Solutions engineer and technical account manager — I work where customers, pro
 - **Background:** 10+ years across DACH, North America and APAC — 600+ accounts advised, 10+ enterprise accounts owned end to end.
 - **Now building:** local-first AI tooling (WebGPU/WebLLM, RAG) and cybersecurity operations depth (CompTIA Security+).
 
-**Portfolio:** [shahriarhaqueabirportfolio.vercel.app](https://shahriarhaqueabirportfolio.vercel.app) ·
+**Portfolio:** [shahriarhaqueabir.com](https://www.shahriarhaqueabir.com) ·
 **LinkedIn:** [in/shahriarhaqueabir](https://www.linkedin.com/in/shahriarhaqueabir) ·
 **Writing:** [dev.to](https://dev.to/shahriarhaqueabir) · [Medium](https://medium.com/@shahriarhaqueabir)
 
