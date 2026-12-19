@@ -1,5 +1,10 @@
 # Shahriar Haque Abir
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-shahriarhaqueabir.com-0EA5E9)](https://www.shahriarhaqueabir.com)
+[![GitHub](https://img.shields.io/badge/GitHub-shahriarhaqueabir-181717?logo=github)](https://github.com/shahriarhaqueabir)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-shahriarhaqueabir-0A66C2?logo=linkedin)](https://www.linkedin.com/in/shahriarhaqueabir)
+[![Dev.to](https://img.shields.io/badge/Dev.to-shahriarhaqueabir-0A0A0A?logo=dev.to)](https://dev.to/shahriarhaqueabir)
+
 Solutions engineer and technical account manager — I work where customers, product and engineering meet.
 
 - **What I do:** technical discovery, solution design, integrations, Tier-3 escalations and enterprise account ownership for B2B SaaS.
